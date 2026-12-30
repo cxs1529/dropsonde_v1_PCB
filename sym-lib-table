@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "dropsonde-lib")(type "KiCad")(uri "${KIPRJMOD}/library/dropsonde-lib.kicad_sym")(options "")(descr "dropsonde v1 schematic library"))
+)

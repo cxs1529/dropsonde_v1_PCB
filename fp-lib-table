@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "dropsonde-lib")(type "KiCad")(uri "${KIPRJMOD}/library/dropsonde-lib.pretty")(options "")(descr "dropsonde v1 footprint library"))
+)
